@@ -28,6 +28,7 @@ for (const [name, input, expected] of [
 
 const htmlPaths = [
   "index.html",
+  "veytrona/index.html",
   "learn/index.html",
   "learn/first-workflow.html",
   "work/cupid-routing.html"
